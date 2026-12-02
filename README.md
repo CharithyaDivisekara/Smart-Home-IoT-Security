@@ -37,12 +37,13 @@ Configuration
   Set up wireless connectivity for the laptop and smartphone.
   Connected and registered IoT devices with the Home Gateway.
   Configured a motion-based automation rule to activate the smart lamp and security siren.
+
   
-Testing and Verification
-  Verified wireless network connectivity.
-  Checked IoT device registration.  
-  Tested motion detection.
-  Verified smart lamp and siren automation.
+Testing and Verification.
+    Verified wireless network connectivity.
+    Checked IoT device registration.  
+    Tested motion detection.
+    Verified smart lamp and siren automation.
 
 
 
